@@ -2,7 +2,7 @@
 
 **Applied AI & Machine Learning Engineering** · [LinkedIn](https://www.linkedin.com/in/ishaan-r-patel/)
 
-I'm pursuing a BS in Computer Science and an MS in Artificial Intelligence at Worcester Polytechnic Institute (WPI). I expect to graduate in **May 2027**.
+I'm pursuing a combined M.S. in Artificial Intelligence and B.S. in Computer Science at Worcester Polytechnic Institute, graduating in **May 2027**. I'm primarily interested in machine learning, generative and multimodal AI, reinforcement learning, and developing and deploying AI systems.
 
 ## Featured projects
 

@@ -6,6 +6,8 @@ I'm pursuing a combined M.S. in Artificial Intelligence and B.S. in Computer Sci
 
 ## Featured projects
 
-### [Atari Breakout · Curriculum learning](https://github.com/irpatel0/breakout-curriculum-rl)
+### [Diffusion Language Models for Story Generation](https://github.com/irpatel0/masked-diffusion-story-generation)
 
-### [Lunar Lander · Policy evaluation](https://github.com/irpatel0/RBE577-Project3)
+### [Double DQN for Balatro](https://github.com/irpatel0/balatro-dqn)
+
+

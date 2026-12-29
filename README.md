@@ -10,6 +10,8 @@ I'm pursuing a combined M.S. in Artificial Intelligence and B.S. in Computer Sci
 
 Trained two 33.4-million-parameter Transformers from scratch to compare masked diffusion and autoregressive approaches to short story generation across keyword usage, coherence, and generation speed.
 
+[Live Demo](https://huggingface.co/spaces/irpatel0/masked-diffusion-story-generation) · [Pretrained Models](https://huggingface.co/irpatel0/masked-diffusion-story-generation)
+
 ### [Double DQN for Balatro](https://github.com/irpatel0/balatro-dqn)
 
 Trained a Double DQN agent to play Balatro and evaluated the effectiveness of prioritized experience replay and multi-step returns. The best-performing agent achieved an 81.84% Ante 3 clear rate across 50,000 evaluation episodes.

@@ -22,7 +22,7 @@ Developed a multimodal chatbot supporting local and API-based inference, with Do
 
 ### [Deep Homography Estimation](https://github.com/irpatel0/deep-homography-estimation)
 
-Implemented a traditional computer vision pipeline for panorama stitching and compared supervised and unsupervised deep learning approaches to homography estimation using PyTorch.
+Implemented a traditional computer vision pipeline for panorama stitching and compared supervised and unsupervised deep learning approaches to homography estimation using PyTorch. The supervised model achieved a mean test corner error of 3.99 pixels, a 76.82% reduction compared to the identity baseline.
 
 ### [CSAssist](https://github.com/irpatel0/cs-assist)
 
